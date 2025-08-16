@@ -51,7 +51,7 @@
 
     <div
       v-show="showMenu"
-      class="md:hidden pt-6 fixed top-[60px] left-0 w-full z-50 transition-all duration-300 ease-in-out"
+      class="md:hidden pt-6 fixed top-[50px] left-0 w-full z-50 transition-all duration-300 ease-in-out"
     >
       <div
         class="flex flex-col sm:flex-row justify-end font-Roboto text-white bg-gradient-to-r from-gray-900 via-black to-gray-900 font-semibold p-4 space-y-2 sm:space-y-0 sm:space-x-4"

@@ -144,7 +144,6 @@ import { ref } from 'vue'
 import { useHackathonStore } from '@/stores/useHackathonStore'
 const hackathonStore = useHackathonStore()
 const activeCard = ref(null)
-
 const toggleCard = (index) => {
   activeCard.value = activeCard.value === index ? null : index
 }
